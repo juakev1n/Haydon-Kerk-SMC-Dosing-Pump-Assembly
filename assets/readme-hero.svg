@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Haydon Kerk 43F4K &amp; SMC Precision Metering and Dosing Pump Assembly">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1520"/>
+      <stop offset="55%" stop-color="#101B29"/>
+      <stop offset="100%" stop-color="#131F2E"/>
+    </linearGradient>
+    <linearGradient id="blueGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4A89C7"/>
+      <stop offset="100%" stop-color="#2F649B"/>
+    </linearGradient>
+    <linearGradient id="terraGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#C9614B"/>
+      <stop offset="100%" stop-color="#9E4230"/>
+    </linearGradient>
+    <linearGradient id="tealGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2A9D8F"/>
+      <stop offset="100%" stop-color="#217E73"/>
+    </linearGradient>
+    <pattern id="draftGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#1E2D3D" stroke-width="0.8" opacity="0.45"/>
+    </pattern>
+    <radialGradient id="softGlow" cx="78%" cy="48%" r="36%">
+      <stop offset="0%" stop-color="#3B79B8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0D1520" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Base Frame -->
+  <rect x="0.75" y="0.75" width="1198.5" height="338.5" rx="16" fill="url(#bgGrad)" stroke="#243447" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1198" height="338" rx="16" fill="url(#draftGrid)"/>
+  <rect x="1" y="1" width="1198" height="338" rx="16" fill="url(#softGlow)"/>
+
+  <!-- Top subtle accent bar -->
+  <rect x="44" y="0.75" width="116" height="3" rx="1.5" fill="#10B981"/>
+  <rect x="166" y="0.75" width="52" height="3" rx="1.5" fill="#3B79B8"/>
+  <rect x="224" y="0.75" width="36" height="3" rx="1.5" fill="#B8533E"/>
+
+  <!-- Left Typographic Content -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <!-- Eyebrow -->
+    <circle cx="52" cy="59" r="4.5" fill="#10B981"/>
+    <circle cx="52" cy="59" r="8" fill="#10B981" opacity="0.18"/>
+    <text x="68" y="63.5" fill="#8FA6BD" font-size="11.5" font-weight="600" letter-spacing="1.6" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace">CLOSED-LOOP FLUIDICS · HARDWARE ARCHIVE</text>
+
+    <!-- Primary Headline -->
+    <text x="44" y="128" fill="#F1F5F9" font-size="47" font-weight="750" letter-spacing="-1.2">Haydon Kerk 43F4K &amp; SMC</text>
+
+    <!-- Subheadline -->
+    <text x="46" y="166" fill="#B3C4D6" font-size="22" font-weight="400" letter-spacing="-0.2">Precision Metering &amp; Dosing Pump Assembly</text>
+
+    <!-- Spec Pills -->
+    <g transform="translate(46, 200)" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="600">
+      <!-- Pill 1 -->
+      <rect x="0" y="0" width="152" height="30" rx="6" fill="#132520" stroke="#10B981" stroke-opacity="0.45" stroke-width="1"/>
+      <circle cx="14" cy="15" r="3" fill="#10B981"/>
+      <text x="25" y="19" fill="#6EE7B7">Firmware V4.1 Pro</text>
+
+      <!-- Pill 2 -->
+      <rect x="162" y="0" width="150" height="30" rx="6" fill="#142233" stroke="#3B79B8" stroke-opacity="0.55" stroke-width="1"/>
+      <circle cx="176" cy="15" r="3" fill="#5CA0E6"/>
+      <text x="187" y="19" fill="#93C5FD">Solid B-Rep V2.5</text>
+
+      <!-- Pill 3 -->
+      <rect x="322" y="0" width="128" height="30" rx="6" fill="#2A1A18" stroke="#B8533E" stroke-opacity="0.55" stroke-width="1"/>
+      <circle cx="336" cy="15" r="3" fill="#D66B54"/>
+      <text x="347" y="19" fill="#F2A999">AS5600 12-bit</text>
+
+      <!-- Pill 4 -->
+      <rect x="460" y="0" width="160" height="30" rx="6" fill="#152627" stroke="#2A9D8F" stroke-opacity="0.55" stroke-width="1"/>
+      <circle cx="474" cy="15" r="3" fill="#2A9D8F"/>
+      <text x="485" y="19" fill="#7FD4CA">Bambu Lab A1 mini</text>
+    </g>
+
+    <!-- Bottom Metadata & Credit -->
+    <line x1="46" y1="274" x2="666" y2="274" stroke="#243447" stroke-width="1"/>
+    <text x="46" y="298" fill="#7D93AA" font-size="13" font-weight="500">Developed by <tspan fill="#E2E8F0" font-weight="600">Van Thanh Vo</tspan></text>
+    <text x="666" y="298" text-anchor="end" fill="#647B93" font-size="11.5" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace">RELEASE: 2026-12 · 0.000 mm³ OVERLAP</text>
+  </g>
+
+  <!-- Vertical Separator -->
+  <line x1="744" y1="36" x2="744" y2="304" stroke="#223244" stroke-width="1" stroke-dasharray="3 4"/>
+
+  <!-- Right Side-Elevation Engineering Schematic -->
+  <g transform="translate(778, 34)">
+    <!-- Subtle plate frame -->
+    <rect x="0" y="0" width="380" height="272" rx="10" fill="#0B121B" fill-opacity="0.72" stroke="#1E2E40" stroke-width="1"/>
+    <text x="16" y="22" fill="#5D748D" font-size="10" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" letter-spacing="1.1">ELEVATION · V2.5 ENCLOSURE</text>
+    <text x="364" y="22" text-anchor="end" fill="#4B627A" font-size="10" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace">SCALE 1:1.15</text>
+
+    <!-- Enclosure geometry anchored inside (x: 56..300, y: 48..226) -->
+    <!-- Coordinate mapping: 144.1 mm -> 196 px (approx 1.36 px/mm), 148.0 mm -> 178 px (approx 1.20 px/mm) -->
+    <!-- Total origin bottom-right X = 286, top Y = 46, seam1 Y = 136, seam2 Y = 220, bottom Y = 228 -->
+    <!-- Case 1 X: 213..286 (width 73 px ~ 54 mm), Y: 46..136 -->
+    <!-- Case 2 X: 90..286 (width 196 px ~ 144.1 mm), slope from (90, 196) to (158, 136), Y: 136..220 -->
+    <!-- Case 3 X: 90..286, Y: 220..229 -->
+
+    <!-- Datum dashed centerline behind housing -->
+    <line x1="250" y1="36" x2="250" y2="240" stroke="#2D4359" stroke-width="0.9" stroke-dasharray="4 3"/>
+
+    <!-- OEM Steel Plate Cap -->
+    <rect x="213" y="42" width="73" height="5" rx="1" fill="#94A3B8" stroke="#CBD5E1" stroke-width="0.8"/>
+
+    <!-- Case 1: Upper Motor Housing (Steel Blue) -->
+    <rect x="213" y="47" width="73" height="89" rx="1.5" fill="url(#blueGrad)" stroke="#7BB3E8" stroke-width="1.2"/>
+    <!-- Internal motor silhouette -->
+    <rect x="225" y="60" width="49" height="44" rx="2" fill="#1D4063" fill-opacity="0.55" stroke="#8EC2F0" stroke-opacity="0.45" stroke-width="0.9" stroke-dasharray="3 2"/>
+    <!-- Screw tip indicator -->
+    <line x1="249.5" y1="47" x2="249.5" y2="122" stroke="#DCEBFA" stroke-opacity="0.5" stroke-width="1.2" stroke-dasharray="2 2"/>
+    <circle cx="249.5" cy="116" r="4" fill="#1D4063" stroke="#93C5FD" stroke-width="1"/>
+
+    <!-- Case 2: Lower Console Body (Terracotta, 45° slope) -->
+    <path d="M 158 136 L 286 136 L 286 220 L 90 220 L 90 196 Z" fill="url(#terraGrad)" stroke="#E38B78" stroke-width="1.2" stroke-linejoin="round"/>
+    <!-- 45° front panel detail accents (OLED + LED + Controls) -->
+    <line x1="112" y1="176" x2="144" y2="148" stroke="#10B981" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="101" cy="186" r="2.8" fill="#FDE68A"/>
+    <!-- Cooling vents (5 slots) -->
+    <g fill="#1F1210" opacity="0.82">
+      <rect x="139" y="182" width="4.5" height="22" rx="2.2"/>
+      <rect x="148" y="182" width="4.5" height="22" rx="2.2"/>
+      <rect x="157" y="182" width="4.5" height="22" rx="2.2"/>
+      <rect x="166" y="182" width="4.5" height="22" rx="2.2"/>
+      <rect x="175" y="182" width="4.5" height="22" rx="2.2"/>
+    </g>
+    <!-- Rear DC-005 & USB-C hints -->
+    <rect x="282" y="154" width="4" height="14" rx="1" fill="#0B121B" stroke="#F2A999" stroke-width="0.6"/>
+    <rect x="282" y="186" width="4" height="10" rx="1" fill="#0B121B" stroke="#F2A999" stroke-width="0.6"/>
+
+    <!-- Case 3: Bottom Service Lid (Teal) -->
+    <rect x="90" y="220" width="196" height="9" rx="1.5" fill="url(#tealGrad)" stroke="#62C7BB" stroke-width="1"/>
+    <!-- Rubber feet -->
+    <rect x="108" y="229" width="12" height="3" rx="1" fill="#475569"/>
+    <rect x="256" y="229" width="12" height="3" rx="1" fill="#475569"/>
+
+    <!-- Magnetic seam indicators (Ø5x2 mm) -->
+    <g fill="#E2E8F0">
+      <rect x="220" y="134.5" width="7" height="3" rx="1"/>
+      <rect x="272" y="134.5" width="7" height="3" rx="1"/>
+      <rect x="98" y="218.5" width="7" height="3" rx="1"/>
+      <rect x="184" y="218.5" width="7" height="3" rx="1"/>
+      <rect x="272" y="218.5" width="7" height="3" rx="1"/>
+    </g>
+
+    <!-- Dimension Line: Total Height 148.0 mm (Right) -->
+    <g stroke="#5E7791" stroke-width="0.9">
+      <line x1="294" y1="42" x2="318" y2="42"/>
+      <line x1="294" y1="229" x2="318" y2="229"/>
+      <line x1="312" y1="45" x2="312" y2="226"/>
+      <polygon points="312,42 309,48 315,48" fill="#5E7791" stroke="none"/>
+      <polygon points="312,229 309,223 315,223" fill="#5E7791" stroke="none"/>
+    </g>
+    <text x="323" y="138" fill="#9BB1C7" font-size="10.5" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" transform="rotate(90 323 138)" text-anchor="middle">148.0 mm</text>
+
+    <!-- Dimension Line: Total Length 144.1 mm (Bottom) -->
+    <g stroke="#5E7791" stroke-width="0.9">
+      <line x1="90" y1="236" x2="90" y2="253"/>
+      <line x1="286" y1="236" x2="286" y2="253"/>
+      <line x1="93" y1="248" x2="283" y2="248"/>
+      <polygon points="90,248 96,245 96,251" fill="#5E7791" stroke="none"/>
+      <polygon points="286,248 280,245 280,251" fill="#5E7791" stroke="none"/>
+    </g>
+    <text x="188" y="263" text-anchor="middle" fill="#9BB1C7" font-size="10.5" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace">144.1 mm · 20× Ø5×2 mm</text>
+
+    <!-- Callout labels (Left side of diagram) -->
+    <g font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#93C5FD">
+      <line x1="210" y1="84" x2="112" y2="84" stroke="#3B79B8" stroke-width="0.8"/>
+      <circle cx="210" cy="84" r="2" fill="#5CA0E6"/>
+      <text x="16" y="80" fill="#93C5FD">CASE 1 · MOTOR</text>
+      <text x="16" y="92" fill="#647B93">54.0 × 74.6 mm</text>
+    </g>
+    <g font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5">
+      <line x1="126" y1="158" x2="92" y2="128" stroke="#B8533E" stroke-width="0.8"/>
+      <line x1="92" y1="128" x2="16" y2="128" stroke="#B8533E" stroke-width="0.8"/>
+      <circle cx="126" cy="158" r="2" fill="#D66B54"/>
+      <text x="16" y="124" fill="#F2A999">45° CONSOLE</text>
+      <text x="16" y="140" fill="#647B93">OLED · EC11 · E-STOP</text>
+    </g>
+    <g font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5">
+      <line x1="90" y1="224" x2="62" y2="224" stroke="#2A9D8F" stroke-width="0.8"/>
+      <circle cx="90" cy="224" r="2" fill="#2A9D8F"/>
+      <text x="16" y="218" fill="#7FD4CA">CASE 3</text>
+      <text x="16" y="230" fill="#647B93">14 STANDOFFS</text>
+    </g>
+  </g>
+</svg>

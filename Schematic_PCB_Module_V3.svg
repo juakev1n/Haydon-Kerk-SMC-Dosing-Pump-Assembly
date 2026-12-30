@@ -1,0 +1,384 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1040" width="1440" height="1040">
+<defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M 20 0 L 0 0 0 20" fill="none" stroke="#E8EEF5" stroke-width="0.9"/></pattern></defs>
+<rect width="1440" height="1040" fill="#F8FAFC"/>
+<rect x="20" y="94" width="1400" height="796" fill="url(#grid)" rx="8" stroke="#CBD5E1" stroke-width="1.2"/>
+<rect x="20" y="18" width="1400" height="64" rx="8" fill="#0F172A"/>
+<text x="38" y="45" font-family="Helvetica, Arial, sans-serif" font-size="19.5" font-weight="700" fill="#FFFFFF">SƠ ĐỒ HÀN PCB LỖ 4×6 cm — ĐÚNG THỨ TỰ 30 CHÂN ARDUINO NANO V3 THỰC TẾ</text>
+<text x="38" y="67" font-family="Helvetica, Arial, sans-serif" font-size="11.8" fill="#94A3B8">Nhìn từ mặt trên (cổng USB-C quay lên)  •  Chân xám = để trống  •  Bản Firmware V3.4  •  Mọi giắc đặt đúng đối diện chân Nano thật</text>
+<rect x="1216" y="32" width="184" height="36" rx="6" fill="#1E293B" stroke="#38BDF8" stroke-width="1.5"/>
+<text x="1308" y="49" text-anchor="middle" font-family="Menlo, monospace" font-size="10.8" font-weight="700" fill="#38BDF8">TOP VIEW • REAL PIN</text>
+<text x="1308" y="62" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="9.5" fill="#CBD5E1">Cắm trực tiếp PCB 4×6</text>
+<rect x="600" y="146" width="240" height="588" rx="10" fill="#1E3A5F" stroke="#0F2942" stroke-width="2.5"/>
+<rect x="600" y="146" width="240" height="48" rx="10" fill="#0F2942"/>
+<rect x="600" y="178" width="240" height="16" fill="#0F2942"/>
+<text x="720.0" y="169" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">ARDUINO NANO V3</text>
+<text x="720.0" y="185" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="9.8" fill="#93C5FD">Mặt trên (30 chân đúng thực tế)</text>
+<rect x="684" y="124" width="72" height="28" rx="4" fill="#CBD5E1" stroke="#475569" stroke-width="1.8"/>
+<text x="720" y="142" text-anchor="middle" font-family="Menlo, monospace" font-size="10.2" font-weight="700" fill="#1E293B">USB-C ▲</text>
+<rect x="693" y="390" width="54" height="54" rx="4" fill="#0F172A" stroke="#64748B" stroke-width="1.2" transform="rotate(45 720 417)"/>
+<text x="720" y="414" text-anchor="middle" font-family="Menlo, monospace" font-size="8.6" font-weight="700" fill="#E2E8F0">ATmega</text>
+<text x="720" y="426" text-anchor="middle" font-family="Menlo, monospace" font-size="8.6" fill="#93C5FD">328P</text>
+<rect x="698" y="688" width="44" height="30" rx="3" fill="#0F2942" stroke="#475569" stroke-width="1"/>
+<circle cx="707" cy="697" r="2.6" fill="#94A3B8"/>
+<circle cx="720" cy="697" r="2.6" fill="#94A3B8"/>
+<circle cx="733" cy="697" r="2.6" fill="#94A3B8"/>
+<circle cx="707" cy="709" r="2.6" fill="#94A3B8"/>
+<circle cx="720" cy="709" r="2.6" fill="#94A3B8"/>
+<circle cx="733" cy="709" r="2.6" fill="#94A3B8"/>
+<text x="720" y="682" text-anchor="middle" font-family="Menlo, monospace" font-size="7.5" fill="#64748B">ICSP</text>
+<circle cx="612" cy="222" r="4.0" fill="#334155" stroke="#64748B" stroke-width="1"/>
+<text x="622" y="226" font-family="Menlo, monospace" font-size="10.2" fill="#64748B">D13</text>
+<line x1="590" y1="256" x2="600" y2="256" stroke="#EA580C" stroke-width="2.4"/>
+<circle cx="612" cy="256" r="5.0" fill="#FDE68A" stroke="#92400E" stroke-width="1.2"/>
+<text x="622" y="260" font-family="Menlo, monospace" font-size="11.2" font-weight="700" fill="#FFFFFF">3V3</text>
+<text x="652" y="259.5" font-family="Helvetica, Arial, sans-serif" font-size="8.6" fill="#CBD5E1">AS5600</text>
+<circle cx="612" cy="290" r="4.0" fill="#334155" stroke="#64748B" stroke-width="1"/>
+<text x="622" y="294" font-family="Menlo, monospace" font-size="10.2" fill="#64748B">REF</text>
+<line x1="590" y1="324" x2="600" y2="324" stroke="#0284C7" stroke-width="2.4"/>
+<circle cx="612" cy="324" r="5.0" fill="#FDE68A" stroke="#92400E" stroke-width="1.2"/>
+<text x="622" y="328" font-family="Menlo, monospace" font-size="11.2" font-weight="700" fill="#FFFFFF">A0</text>
+<text x="652" y="327.5" font-family="Helvetica, Arial, sans-serif" font-size="8.6" fill="#CBD5E1">LED X</text>
+<line x1="590" y1="358" x2="600" y2="358" stroke="#0284C7" stroke-width="2.4"/>
+<circle cx="612" cy="358" r="5.0" fill="#FDE68A" stroke="#92400E" stroke-width="1.2"/>
+<text x="622" y="362" font-family="Menlo, monospace" font-size="11.2" font-weight="700" fill="#FFFFFF">A1</text>
+<text x="652" y="361.5" font-family="Helvetica, Arial, sans-serif" font-size="8.6" fill="#CBD5E1">LED Đ</text>
+<circle cx="612" cy="392" r="4.0" fill="#334155" stroke="#64748B" stroke-width="1"/>
+<text x="622" y="396" font-family="Menlo, monospace" font-size="10.2" fill="#64748B">A2</text>
+<circle cx="612" cy="426" r="4.0" fill="#334155" stroke="#64748B" stroke-width="1"/>
+<text x="622" y="430" font-family="Menlo, monospace" font-size="10.2" fill="#64748B">A3</text>
+<line x1="590" y1="460" x2="600" y2="460" stroke="#2563EB" stroke-width="2.4"/>
+<circle cx="612" cy="460" r="5.0" fill="#FDE68A" stroke="#92400E" stroke-width="1.2"/>
+<text x="622" y="464" font-family="Menlo, monospace" font-size="11.2" font-weight="700" fill="#FFFFFF">A4</text>
+<text x="652" y="463.5" font-family="Helvetica, Arial, sans-serif" font-size="8.6" fill="#CBD5E1">SDA</text>
+<line x1="590" y1="494" x2="600" y2="494" stroke="#0D9488" stroke-width="2.4"/>
+<circle cx="612" cy="494" r="5.0" fill="#FDE68A" stroke="#92400E" stroke-width="1.2"/>
+<text x="622" y="498" font-family="Menlo, monospace" font-size="11.2" font-weight="700" fill="#FFFFFF">A5</text>
+<text x="652" y="497.5" font-family="Helvetica, Arial, sans-serif" font-size="8.6" fill="#CBD5E1">SCL</text>
+<circle cx="612" cy="528" r="4.0" fill="#334155" stroke="#64748B" stroke-width="1"/>
+<text x="622" y="532" font-family="Menlo, monospace" font-size="10.2" fill="#64748B">A6</text>
+<circle cx="612" cy="562" r="4.0" fill="#334155" stroke="#64748B" stroke-width="1"/>
+<text x="622" y="566" font-family="Menlo, monospace" font-size="10.2" fill="#64748B">A7</text>
+<line x1="590" y1="596" x2="600" y2="596" stroke="#DC2626" stroke-width="2.4"/>
+<circle cx="612" cy="596" r="5.0" fill="#FDE68A" stroke="#92400E" stroke-width="1.2"/>
+<text x="622" y="600" font-family="Menlo, monospace" font-size="11.2" font-weight="700" fill="#FFFFFF">5V</text>
+<text x="652" y="599.5" font-family="Helvetica, Arial, sans-serif" font-size="8.6" fill="#CBD5E1">+5V</text>
+<circle cx="612" cy="630" r="4.0" fill="#334155" stroke="#64748B" stroke-width="1"/>
+<text x="622" y="634" font-family="Menlo, monospace" font-size="10.2" fill="#64748B">RST</text>
+<line x1="590" y1="664" x2="600" y2="664" stroke="#1E293B" stroke-width="2.4"/>
+<circle cx="612" cy="664" r="5.0" fill="#FDE68A" stroke="#92400E" stroke-width="1.2"/>
+<text x="622" y="668" font-family="Menlo, monospace" font-size="11.2" font-weight="700" fill="#FFFFFF">GND</text>
+<text x="652" y="667.5" font-family="Helvetica, Arial, sans-serif" font-size="8.6" fill="#CBD5E1">GND</text>
+<circle cx="612" cy="698" r="4.0" fill="#334155" stroke="#64748B" stroke-width="1"/>
+<text x="622" y="702" font-family="Menlo, monospace" font-size="10.2" fill="#64748B">VIN</text>
+<text x="652" y="701.5" font-family="Helvetica, Arial, sans-serif" font-size="7.8" fill="#64748B">(TRỐNG)</text>
+<circle cx="828" cy="222" r="4.0" fill="#334155" stroke="#64748B" stroke-width="1"/>
+<text x="818" y="226" text-anchor="end" font-family="Menlo, monospace" font-size="10.2" fill="#64748B">D12</text>
+<circle cx="828" cy="256" r="4.0" fill="#334155" stroke="#64748B" stroke-width="1"/>
+<text x="818" y="260" text-anchor="end" font-family="Menlo, monospace" font-size="10.2" fill="#64748B">D11</text>
+<line x1="840" y1="290" x2="850" y2="290" stroke="#BE123C" stroke-width="2.4"/>
+<circle cx="828" cy="290" r="5.0" fill="#FDE68A" stroke="#92400E" stroke-width="1.2"/>
+<text x="818" y="294" text-anchor="end" font-family="Menlo, monospace" font-size="11.2" font-weight="700" fill="#FFFFFF">D10</text>
+<text x="788" y="293.5" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="8.6" fill="#CBD5E1">E-STOP</text>
+<circle cx="828" cy="324" r="4.0" fill="#334155" stroke="#64748B" stroke-width="1"/>
+<text x="818" y="328" text-anchor="end" font-family="Menlo, monospace" font-size="10.2" fill="#64748B">D9</text>
+<text x="788" y="327.5" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="7.8" fill="#64748B">(BỎ SW)</text>
+<line x1="840" y1="358" x2="850" y2="358" stroke="#4F46E5" stroke-width="2.4"/>
+<circle cx="828" cy="358" r="5.0" fill="#FDE68A" stroke="#92400E" stroke-width="1.2"/>
+<text x="818" y="362" text-anchor="end" font-family="Menlo, monospace" font-size="11.2" font-weight="700" fill="#FFFFFF">D8</text>
+<text x="788" y="361.5" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="8.6" fill="#CBD5E1">EC_SW</text>
+<line x1="840" y1="392" x2="850" y2="392" stroke="#4F46E5" stroke-width="2.4"/>
+<circle cx="828" cy="392" r="5.0" fill="#FDE68A" stroke="#92400E" stroke-width="1.2"/>
+<text x="818" y="396" text-anchor="end" font-family="Menlo, monospace" font-size="11.2" font-weight="700" fill="#FFFFFF">D7</text>
+<text x="788" y="395.5" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="8.6" fill="#CBD5E1">EC_B</text>
+<line x1="840" y1="426" x2="850" y2="426" stroke="#4F46E5" stroke-width="2.4"/>
+<circle cx="828" cy="426" r="5.0" fill="#FDE68A" stroke="#92400E" stroke-width="1.2"/>
+<text x="818" y="430" text-anchor="end" font-family="Menlo, monospace" font-size="11.2" font-weight="700" fill="#FFFFFF">D6</text>
+<text x="788" y="429.5" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="8.6" fill="#CBD5E1">EC_A</text>
+<line x1="840" y1="460" x2="850" y2="460" stroke="#9333EA" stroke-width="2.4"/>
+<circle cx="828" cy="460" r="5.0" fill="#FDE68A" stroke="#92400E" stroke-width="1.2"/>
+<text x="818" y="464" text-anchor="end" font-family="Menlo, monospace" font-size="11.2" font-weight="700" fill="#FFFFFF">D5</text>
+<text x="788" y="463.5" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="8.6" fill="#CBD5E1">VAN</text>
+<line x1="840" y1="494" x2="850" y2="494" stroke="#16A34A" stroke-width="2.4"/>
+<circle cx="828" cy="494" r="5.0" fill="#FDE68A" stroke="#92400E" stroke-width="1.2"/>
+<text x="818" y="498" text-anchor="end" font-family="Menlo, monospace" font-size="11.2" font-weight="700" fill="#FFFFFF">D4</text>
+<text x="788" y="497.5" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="8.6" fill="#CBD5E1">EN</text>
+<line x1="840" y1="528" x2="850" y2="528" stroke="#16A34A" stroke-width="2.4"/>
+<circle cx="828" cy="528" r="5.0" fill="#FDE68A" stroke="#92400E" stroke-width="1.2"/>
+<text x="818" y="532" text-anchor="end" font-family="Menlo, monospace" font-size="11.2" font-weight="700" fill="#FFFFFF">D3</text>
+<text x="788" y="531.5" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="8.6" fill="#CBD5E1">DIR</text>
+<line x1="840" y1="562" x2="850" y2="562" stroke="#16A34A" stroke-width="2.4"/>
+<circle cx="828" cy="562" r="5.0" fill="#FDE68A" stroke="#92400E" stroke-width="1.2"/>
+<text x="818" y="566" text-anchor="end" font-family="Menlo, monospace" font-size="11.2" font-weight="700" fill="#FFFFFF">D2</text>
+<text x="788" y="565.5" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="8.6" fill="#CBD5E1">STEP</text>
+<line x1="840" y1="596" x2="850" y2="596" stroke="#1E293B" stroke-width="2.4"/>
+<circle cx="828" cy="596" r="5.0" fill="#FDE68A" stroke="#92400E" stroke-width="1.2"/>
+<text x="818" y="600" text-anchor="end" font-family="Menlo, monospace" font-size="11.2" font-weight="700" fill="#FFFFFF">GND</text>
+<text x="788" y="599.5" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="8.6" fill="#CBD5E1">GND</text>
+<circle cx="828" cy="630" r="4.0" fill="#334155" stroke="#64748B" stroke-width="1"/>
+<text x="818" y="634" text-anchor="end" font-family="Menlo, monospace" font-size="10.2" fill="#64748B">RST</text>
+<circle cx="828" cy="664" r="4.0" fill="#334155" stroke="#64748B" stroke-width="1"/>
+<text x="818" y="668" text-anchor="end" font-family="Menlo, monospace" font-size="10.2" fill="#64748B">RX0</text>
+<circle cx="828" cy="698" r="4.0" fill="#334155" stroke="#64748B" stroke-width="1"/>
+<text x="818" y="702" text-anchor="end" font-family="Menlo, monospace" font-size="10.2" fill="#64748B">TX1</text>
+<rect x="42" y="148" width="300" height="174" rx="7" fill="#FFFFFF" stroke="#EA580C" stroke-width="2"/>
+<path d="M49,148 H335 Q342,148 342,155 V176 H42 V155 Q42,148 49,148 Z" fill="#EA580C"/>
+<text x="52" y="167" font-family="Helvetica, Arial, sans-serif" font-size="12.2" font-weight="700" fill="#FFFFFF">J5 — AS5600 ENCODER</text>
+<text x="52" y="191" font-family="Helvetica, Arial, sans-serif" font-size="9.8" fill="#475569">Header 5 chân — Bỏ công tắc D9</text>
+<rect x="264" y="152.5" width="72" height="19" rx="4" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1"/>
+<text x="300.0" y="165.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#92400E">CHỈ 3V3!</text>
+<circle cx="332" cy="212" r="4.2" fill="#FFFFFF" stroke="#EA580C" stroke-width="2"/>
+<line x1="337" y1="212" x2="342" y2="212" stroke="#EA580C" stroke-width="2.2"/>
+<text x="322" y="216" text-anchor="end" font-family="Menlo, monospace" font-size="10.6" font-weight="600" fill="#0F172A">VCC (+3V3 RIÊNG)</text>
+<text x="52" y="216" font-family="Menlo, monospace" font-size="9.5" fill="#64748B">[1]</text>
+<circle cx="332" cy="236" r="4.2" fill="#FFFFFF" stroke="#1E293B" stroke-width="2"/>
+<line x1="337" y1="236" x2="342" y2="236" stroke="#1E293B" stroke-width="2.2"/>
+<text x="322" y="240" text-anchor="end" font-family="Menlo, monospace" font-size="10.6" font-weight="600" fill="#0F172A">GND</text>
+<text x="52" y="240" font-family="Menlo, monospace" font-size="9.5" fill="#64748B">[2]</text>
+<circle cx="332" cy="260" r="4.2" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+<line x1="337" y1="260" x2="342" y2="260" stroke="#2563EB" stroke-width="2.2"/>
+<text x="322" y="264" text-anchor="end" font-family="Menlo, monospace" font-size="10.6" font-weight="600" fill="#0F172A">SDA (A4)</text>
+<text x="52" y="264" font-family="Menlo, monospace" font-size="9.5" fill="#64748B">[3]</text>
+<circle cx="332" cy="284" r="4.2" fill="#FFFFFF" stroke="#0D9488" stroke-width="2"/>
+<line x1="337" y1="284" x2="342" y2="284" stroke="#0D9488" stroke-width="2.2"/>
+<text x="322" y="288" text-anchor="end" font-family="Menlo, monospace" font-size="10.6" font-weight="600" fill="#0F172A">SCL (A5)</text>
+<text x="52" y="288" font-family="Menlo, monospace" font-size="9.5" fill="#64748B">[4]</text>
+<circle cx="332" cy="308" r="4.2" fill="#FFFFFF" stroke="#1E293B" stroke-width="2"/>
+<line x1="337" y1="308" x2="342" y2="308" stroke="#1E293B" stroke-width="2.2"/>
+<text x="322" y="312" text-anchor="end" font-family="Menlo, monospace" font-size="10.6" font-weight="600" fill="#0F172A">DIR (nối GND)</text>
+<text x="52" y="312" font-family="Menlo, monospace" font-size="9.5" fill="#64748B">[5]</text>
+<rect x="42" y="338" width="300" height="122" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2" stroke-dasharray="7,4"/>
+<path d="M49,338 H335 Q342,338 342,345 V366 H42 V345 Q42,338 49,338 Z" fill="#0284C7"/>
+<text x="52" y="357" font-family="Helvetica, Arial, sans-serif" font-size="12.2" font-weight="700" fill="#FFFFFF">J10 — CHỜ 2 ĐÈN LED</text>
+<text x="52" y="381" font-family="Helvetica, Arial, sans-serif" font-size="9.8" fill="#475569">Header 3 chân (tùy chọn gắn sau)</text>
+<circle cx="332" cy="400" r="4.2" fill="#FFFFFF" stroke="#0284C7" stroke-width="2"/>
+<line x1="337" y1="400" x2="342" y2="400" stroke="#0284C7" stroke-width="2.2"/>
+<text x="322" y="404" text-anchor="end" font-family="Menlo, monospace" font-size="10.6" font-weight="600" fill="#0F172A">A0 → LED Xanh</text>
+<text x="52" y="404" font-family="Menlo, monospace" font-size="9.5" fill="#64748B">[1]</text>
+<circle cx="332" cy="424" r="4.2" fill="#FFFFFF" stroke="#0284C7" stroke-width="2"/>
+<line x1="337" y1="424" x2="342" y2="424" stroke="#0284C7" stroke-width="2.2"/>
+<text x="322" y="428" text-anchor="end" font-family="Menlo, monospace" font-size="10.6" font-weight="600" fill="#0F172A">A1 → LED Đỏ</text>
+<text x="52" y="428" font-family="Menlo, monospace" font-size="9.5" fill="#64748B">[2]</text>
+<circle cx="332" cy="448" r="4.2" fill="#FFFFFF" stroke="#1E293B" stroke-width="2"/>
+<line x1="337" y1="448" x2="342" y2="448" stroke="#1E293B" stroke-width="2.2"/>
+<text x="322" y="452" text-anchor="end" font-family="Menlo, monospace" font-size="10.6" font-weight="600" fill="#0F172A">GND</text>
+<text x="52" y="452" font-family="Menlo, monospace" font-size="9.5" fill="#64748B">[3]</text>
+<rect x="42" y="476" width="300" height="152" rx="7" fill="#FFFFFF" stroke="#0D9488" stroke-width="2"/>
+<path d="M49,476 H335 Q342,476 342,483 V504 H42 V483 Q42,476 49,476 Z" fill="#0D9488"/>
+<text x="52" y="495" font-family="Helvetica, Arial, sans-serif" font-size="12.2" font-weight="700" fill="#FFFFFF">J4 — OLED GM009605</text>
+<text x="52" y="519" font-family="Helvetica, Arial, sans-serif" font-size="9.8" fill="#475569">Header 4 chân (thứ tự chân NGƯỢC!)</text>
+<rect x="261.3" y="480.5" width="74.7" height="19" rx="4" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1"/>
+<text x="298.65000000000003" y="493.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#92400E">1:GND→4:SDA</text>
+<circle cx="332" cy="536" r="4.2" fill="#FFFFFF" stroke="#1E293B" stroke-width="2"/>
+<line x1="337" y1="536" x2="342" y2="536" stroke="#1E293B" stroke-width="2.2"/>
+<text x="322" y="540" text-anchor="end" font-family="Menlo, monospace" font-size="10.6" font-weight="600" fill="#0F172A">GND</text>
+<text x="52" y="540" font-family="Menlo, monospace" font-size="9.5" fill="#64748B">[1]</text>
+<circle cx="332" cy="560" r="4.2" fill="#FFFFFF" stroke="#DC2626" stroke-width="2"/>
+<line x1="337" y1="560" x2="342" y2="560" stroke="#DC2626" stroke-width="2.2"/>
+<text x="322" y="564" text-anchor="end" font-family="Menlo, monospace" font-size="10.6" font-weight="600" fill="#0F172A">VDD (+5V)</text>
+<text x="52" y="564" font-family="Menlo, monospace" font-size="9.5" fill="#64748B">[2]</text>
+<circle cx="332" cy="584" r="4.2" fill="#FFFFFF" stroke="#0D9488" stroke-width="2"/>
+<line x1="337" y1="584" x2="342" y2="584" stroke="#0D9488" stroke-width="2.2"/>
+<text x="322" y="588" text-anchor="end" font-family="Menlo, monospace" font-size="10.6" font-weight="600" fill="#0F172A">SCK (A5)</text>
+<text x="52" y="588" font-family="Menlo, monospace" font-size="9.5" fill="#64748B">[3]</text>
+<circle cx="332" cy="608" r="4.2" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+<line x1="337" y1="608" x2="342" y2="608" stroke="#2563EB" stroke-width="2.2"/>
+<text x="322" y="612" text-anchor="end" font-family="Menlo, monospace" font-size="10.6" font-weight="600" fill="#0F172A">SDA (A4)</text>
+<text x="52" y="612" font-family="Menlo, monospace" font-size="9.5" fill="#64748B">[4]</text>
+<rect x="42" y="646" width="300" height="166" rx="7" fill="#FFFFFF" stroke="#DC2626" stroke-width="2"/>
+<path d="M49,646 H335 Q342,646 342,653 V674 H42 V653 Q42,646 49,646 Z" fill="#DC2626"/>
+<text x="52" y="665" font-family="Helvetica, Arial, sans-serif" font-size="12.2" font-weight="700" fill="#FFFFFF">J1 — NGUỒN 5V (XL4015)</text>
+<text x="52" y="689" font-family="Helvetica, Arial, sans-serif" font-size="9.8" fill="#475569">Header 2 chân — Chỉnh VOM = 5.00V</text>
+<circle cx="332" cy="708" r="4.2" fill="#FFFFFF" stroke="#DC2626" stroke-width="2"/>
+<line x1="337" y1="708" x2="342" y2="708" stroke="#DC2626" stroke-width="2.2"/>
+<text x="322" y="712" text-anchor="end" font-family="Menlo, monospace" font-size="10.6" font-weight="600" fill="#0F172A">+5V_IN (XL4015 OUT+)</text>
+<text x="52" y="712" font-family="Menlo, monospace" font-size="9.5" fill="#64748B">[1]</text>
+<circle cx="332" cy="738" r="4.2" fill="#FFFFFF" stroke="#1E293B" stroke-width="2"/>
+<line x1="337" y1="738" x2="342" y2="738" stroke="#1E293B" stroke-width="2.2"/>
+<text x="322" y="742" text-anchor="end" font-family="Menlo, monospace" font-size="10.6" font-weight="600" fill="#0F172A">GND (chung 24V-)</text>
+<text x="52" y="742" font-family="Menlo, monospace" font-size="9.5" fill="#64748B">[2]</text>
+<rect x="50" y="787" width="284" height="19" rx="3" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="0.9"/>
+<text x="57" y="800" font-family="Helvetica, Arial, sans-serif" font-size="9.2" font-weight="600" fill="#334155">Rút JP_5V khi cắm cáp USB-C nạp code!</text>
+<polyline points="342,708 414,708" fill="none" stroke="#DC2626" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="414" y="697" width="34" height="22" rx="4" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.8"/>
+<text x="431" y="690" text-anchor="middle" font-family="Menlo, monospace" font-size="9" font-weight="700" fill="#B91C1C">JP_5V</text>
+<circle cx="422" cy="708" r="2.7" fill="#DC2626"/>
+<circle cx="440" cy="708" r="2.7" fill="#DC2626"/>
+<line x1="422" y1="708" x2="440" y2="708" stroke="#991B1B" stroke-width="2.8"/>
+<polyline points="448,708 482,708" fill="none" stroke="#DC2626" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="382" cy="708" r="3.6" fill="#DC2626" stroke="#FFFFFF" stroke-width="1"/>
+<polyline points="382,708 382,718" fill="none" stroke="#DC2626" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="373" y1="718" x2="391" y2="718" stroke="#DC2626" stroke-width="2.4"/>
+<path d="M373,725 Q382,720 391,725" fill="none" stroke="#1E293B" stroke-width="2.2"/>
+<polyline points="382,724 382,738" fill="none" stroke="#1E293B" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="382" cy="738" r="3.6" fill="#1E293B" stroke="#FFFFFF" stroke-width="1"/>
+<text x="382" y="756" text-anchor="middle" font-family="Menlo, monospace" font-size="8.0" font-weight="700" fill="#334155">C1</text>
+<text x="382" y="766" text-anchor="middle" font-family="Menlo, monospace" font-size="7.2" fill="#475569">1000µF</text>
+<text x="382" y="775" text-anchor="middle" font-family="Menlo, monospace" font-size="7.2" fill="#475569">25V</text>
+<text x="366" y="716" font-family="Menlo, monospace" font-size="8" font-weight="700" fill="#DC2626">+</text>
+<polyline points="506,236 506,808" fill="none" stroke="#1E293B" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="342,236 506,236" fill="none" stroke="#1E293B" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="506" cy="236" r="4.1" fill="#1E293B" stroke="#FFFFFF" stroke-width="1"/>
+<polyline points="342,308 506,308" fill="none" stroke="#1E293B" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="506" cy="308" r="4.1" fill="#1E293B" stroke="#FFFFFF" stroke-width="1"/>
+<polyline points="342,448 506,448" fill="none" stroke="#1E293B" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5,3"/>
+<circle cx="506" cy="448" r="4.1" fill="#1E293B" stroke="#FFFFFF" stroke-width="1"/>
+<polyline points="342,536 506,536" fill="none" stroke="#1E293B" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="506" cy="536" r="4.1" fill="#1E293B" stroke="#FFFFFF" stroke-width="1"/>
+<polyline points="506,664 590,664" fill="none" stroke="#1E293B" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="506" cy="664" r="4.1" fill="#1E293B" stroke="#FFFFFF" stroke-width="1"/>
+<polyline points="342,738 506,738" fill="none" stroke="#1E293B" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="506" cy="738" r="4.1" fill="#1E293B" stroke="#FFFFFF" stroke-width="1"/>
+<polyline points="482,560 482,838" fill="none" stroke="#DC2626" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="342,560 482,560" fill="none" stroke="#DC2626" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="482" cy="560" r="4.1" fill="#DC2626" stroke="#FFFFFF" stroke-width="1"/>
+<polyline points="482,596 590,596" fill="none" stroke="#DC2626" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="482" cy="596" r="4.1" fill="#DC2626" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="482" cy="708" r="4.1" fill="#DC2626" stroke="#FFFFFF" stroke-width="1"/>
+<polyline points="590,256 556,256 556,212 342,212" fill="none" stroke="#EA580C" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="366.4" y="195" width="131.2" height="13" rx="3" fill="#FFF7ED" fill-opacity="0.95" stroke="#EA580C" stroke-width="0.7"/>
+<text x="432" y="204.5" text-anchor="middle" font-family="Menlo, monospace" font-size="8.1" font-weight="700" fill="#EA580C">3V3 RIÊNG (CHỈ AS5600)</text>
+<polyline points="590,324 530,324 530,400 342,400" fill="none" stroke="#0284C7" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5,3"/>
+<polyline points="590,358 542,358 542,424 342,424" fill="none" stroke="#0284C7" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5,3"/>
+<polyline points="590,460 536,460" fill="none" stroke="#2563EB" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="536,260 536,608" fill="none" stroke="#2563EB" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="536" cy="460" r="4.1" fill="#2563EB" stroke="#FFFFFF" stroke-width="1"/>
+<polyline points="536,260 342,260" fill="none" stroke="#2563EB" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="536" cy="260" r="4.1" fill="#2563EB" stroke="#FFFFFF" stroke-width="1"/>
+<polyline points="536,608 342,608" fill="none" stroke="#2563EB" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="536" cy="608" r="4.1" fill="#2563EB" stroke="#FFFFFF" stroke-width="1"/>
+<rect x="405.6" y="253" width="52.8" height="13" rx="3" fill="#EFF6FF" fill-opacity="0.95" stroke="#2563EB" stroke-width="0.7"/>
+<text x="432" y="262.5" text-anchor="middle" font-family="Menlo, monospace" font-size="8.1" font-weight="700" fill="#2563EB">SDA (A4)</text>
+<polyline points="590,494 568,494" fill="none" stroke="#0D9488" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="568,284 568,584" fill="none" stroke="#0D9488" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="568" cy="494" r="4.1" fill="#0D9488" stroke="#FFFFFF" stroke-width="1"/>
+<polyline points="568,284 342,284" fill="none" stroke="#0D9488" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="568" cy="284" r="4.1" fill="#0D9488" stroke="#FFFFFF" stroke-width="1"/>
+<polyline points="568,584 342,584" fill="none" stroke="#0D9488" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="568" cy="584" r="4.1" fill="#0D9488" stroke="#FFFFFF" stroke-width="1"/>
+<rect x="405.6" y="277" width="52.8" height="13" rx="3" fill="#F0FDFA" fill-opacity="0.95" stroke="#0D9488" stroke-width="0.7"/>
+<text x="432" y="286.5" text-anchor="middle" font-family="Menlo, monospace" font-size="8.1" font-weight="700" fill="#0D9488">SCL (A5)</text>
+<rect x="1098" y="218" width="300" height="108" rx="7" fill="#FFFFFF" stroke="#BE123C" stroke-width="2"/>
+<path d="M1105,218 H1391 Q1398,218 1398,225 V246 H1098 V225 Q1098,218 1105,218 Z" fill="#BE123C"/>
+<text x="1108" y="237" font-family="Helvetica, Arial, sans-serif" font-size="12.2" font-weight="700" fill="#FFFFFF">J8 — NÚT DỪNG E-STOP</text>
+<text x="1108" y="261" font-family="Helvetica, Arial, sans-serif" font-size="9.8" fill="#475569">Header 2 chân — Keycap switch cơ</text>
+<circle cx="1108" cy="284" r="4.2" fill="#FFFFFF" stroke="#BE123C" stroke-width="2"/>
+<line x1="1098" y1="284" x2="1103" y2="284" stroke="#BE123C" stroke-width="2.2"/>
+<text x="1118" y="288" text-anchor="start" font-family="Menlo, monospace" font-size="10.6" font-weight="600" fill="#0F172A">ESTOP (D10)</text>
+<text x="1388" y="288" text-anchor="end" font-family="Menlo, monospace" font-size="9.5" fill="#64748B">[1]</text>
+<circle cx="1108" cy="310" r="4.2" fill="#FFFFFF" stroke="#1E293B" stroke-width="2"/>
+<line x1="1098" y1="310" x2="1103" y2="310" stroke="#1E293B" stroke-width="2.2"/>
+<text x="1118" y="314" text-anchor="start" font-family="Menlo, monospace" font-size="10.6" font-weight="600" fill="#0F172A">GND</text>
+<text x="1388" y="314" text-anchor="end" font-family="Menlo, monospace" font-size="9.5" fill="#64748B">[2]</text>
+<rect x="1098" y="336" width="300" height="146" rx="7" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+<path d="M1105,336 H1391 Q1398,336 1398,343 V364 H1098 V343 Q1098,336 1105,336 Z" fill="#4F46E5"/>
+<text x="1108" y="355" font-family="Helvetica, Arial, sans-serif" font-size="12.2" font-weight="700" fill="#FFFFFF">J6 — ROTARY EC11</text>
+<text x="1108" y="379" font-family="Helvetica, Arial, sans-serif" font-size="9.8" fill="#475569">Header 4 chân — Núm xoay Menu</text>
+<circle cx="1108" cy="396" r="4.2" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+<line x1="1098" y1="396" x2="1103" y2="396" stroke="#4F46E5" stroke-width="2.2"/>
+<text x="1118" y="400" text-anchor="start" font-family="Menlo, monospace" font-size="10.6" font-weight="600" fill="#0F172A">SW (D8)</text>
+<text x="1388" y="400" text-anchor="end" font-family="Menlo, monospace" font-size="9.5" fill="#64748B">[1]</text>
+<circle cx="1108" cy="420" r="4.2" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+<line x1="1098" y1="420" x2="1103" y2="420" stroke="#4F46E5" stroke-width="2.2"/>
+<text x="1118" y="424" text-anchor="start" font-family="Menlo, monospace" font-size="10.6" font-weight="600" fill="#0F172A">B / DT (D7)</text>
+<text x="1388" y="424" text-anchor="end" font-family="Menlo, monospace" font-size="9.5" fill="#64748B">[2]</text>
+<circle cx="1108" cy="444" r="4.2" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+<line x1="1098" y1="444" x2="1103" y2="444" stroke="#4F46E5" stroke-width="2.2"/>
+<text x="1118" y="448" text-anchor="start" font-family="Menlo, monospace" font-size="10.6" font-weight="600" fill="#0F172A">A / CLK (D6)</text>
+<text x="1388" y="448" text-anchor="end" font-family="Menlo, monospace" font-size="9.5" fill="#64748B">[3]</text>
+<circle cx="1108" cy="468" r="4.2" fill="#FFFFFF" stroke="#1E293B" stroke-width="2"/>
+<line x1="1098" y1="468" x2="1103" y2="468" stroke="#1E293B" stroke-width="2.2"/>
+<text x="1118" y="472" text-anchor="start" font-family="Menlo, monospace" font-size="10.6" font-weight="600" fill="#0F172A">GND (chung C+SW2)</text>
+<text x="1388" y="472" text-anchor="end" font-family="Menlo, monospace" font-size="9.5" fill="#64748B">[4]</text>
+<rect x="1098" y="492" width="300" height="120" rx="7" fill="#FFFFFF" stroke="#9333EA" stroke-width="2"/>
+<path d="M1105,492 H1391 Q1398,492 1398,499 V520 H1098 V499 Q1098,492 1105,492 Z" fill="#9333EA"/>
+<text x="1108" y="511" font-family="Helvetica, Arial, sans-serif" font-size="12.2" font-weight="700" fill="#FFFFFF">J3 — MOSFET VAN SMC 24V</text>
+<text x="1108" y="535" font-family="Helvetica, Arial, sans-serif" font-size="9.8" fill="#475569">Header 2 chân — Lái van 24VDC</text>
+<circle cx="1108" cy="550" r="4.2" fill="#FFFFFF" stroke="#9333EA" stroke-width="2"/>
+<line x1="1098" y1="550" x2="1103" y2="550" stroke="#9333EA" stroke-width="2.2"/>
+<text x="1118" y="554" text-anchor="start" font-family="Menlo, monospace" font-size="10.6" font-weight="600" fill="#0F172A">PWM (D5)</text>
+<text x="1388" y="554" text-anchor="end" font-family="Menlo, monospace" font-size="9.5" fill="#64748B">[1]</text>
+<circle cx="1108" cy="574" r="4.2" fill="#FFFFFF" stroke="#1E293B" stroke-width="2"/>
+<line x1="1098" y1="574" x2="1103" y2="574" stroke="#1E293B" stroke-width="2.2"/>
+<text x="1118" y="578" text-anchor="start" font-family="Menlo, monospace" font-size="10.6" font-weight="600" fill="#0F172A">GND</text>
+<text x="1388" y="578" text-anchor="end" font-family="Menlo, monospace" font-size="9.5" fill="#64748B">[2]</text>
+<rect x="1106" y="587" width="284" height="19" rx="3" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="0.9"/>
+<text x="1113" y="600" font-family="Helvetica, Arial, sans-serif" font-size="9.2" font-weight="600" fill="#334155">Diode 1N4007 đầu van (vạch bạc vào +)</text>
+<rect x="1098" y="622" width="300" height="194" rx="7" fill="#FFFFFF" stroke="#16A34A" stroke-width="2"/>
+<path d="M1105,622 H1391 Q1398,622 1398,629 V650 H1098 V629 Q1098,622 1105,622 Z" fill="#16A34A"/>
+<text x="1108" y="641" font-family="Helvetica, Arial, sans-serif" font-size="12.2" font-weight="700" fill="#FFFFFF">J2 — ĐẾ DRIVER A4988</text>
+<text x="1108" y="665" font-family="Helvetica, Arial, sans-serif" font-size="9.8" fill="#475569">Header 5 chân — Motor 43F4K</text>
+<circle cx="1108" cy="682" r="4.2" fill="#FFFFFF" stroke="#16A34A" stroke-width="2"/>
+<line x1="1098" y1="682" x2="1103" y2="682" stroke="#16A34A" stroke-width="2.2"/>
+<text x="1118" y="686" text-anchor="start" font-family="Menlo, monospace" font-size="10.6" font-weight="600" fill="#0F172A">EN (D4 — Vàng trái)</text>
+<text x="1388" y="686" text-anchor="end" font-family="Menlo, monospace" font-size="9.5" fill="#64748B">[1]</text>
+<circle cx="1108" cy="706" r="4.2" fill="#FFFFFF" stroke="#16A34A" stroke-width="2"/>
+<line x1="1098" y1="706" x2="1103" y2="706" stroke="#16A34A" stroke-width="2.2"/>
+<text x="1118" y="710" text-anchor="start" font-family="Menlo, monospace" font-size="10.6" font-weight="600" fill="#0F172A">DIR (D3 — Vàng phải)</text>
+<text x="1388" y="710" text-anchor="end" font-family="Menlo, monospace" font-size="9.5" fill="#64748B">[2]</text>
+<circle cx="1108" cy="730" r="4.2" fill="#FFFFFF" stroke="#16A34A" stroke-width="2"/>
+<line x1="1098" y1="730" x2="1103" y2="730" stroke="#16A34A" stroke-width="2.2"/>
+<text x="1118" y="734" text-anchor="start" font-family="Menlo, monospace" font-size="10.6" font-weight="600" fill="#0F172A">STEP (D2 — Vàng giữa)</text>
+<text x="1388" y="734" text-anchor="end" font-family="Menlo, monospace" font-size="9.5" fill="#64748B">[3]</text>
+<circle cx="1108" cy="754" r="4.2" fill="#FFFFFF" stroke="#DC2626" stroke-width="2"/>
+<line x1="1098" y1="754" x2="1103" y2="754" stroke="#DC2626" stroke-width="2.2"/>
+<text x="1118" y="758" text-anchor="start" font-family="Menlo, monospace" font-size="10.6" font-weight="600" fill="#0F172A">+5V Logic (hàng Đỏ V)</text>
+<text x="1388" y="758" text-anchor="end" font-family="Menlo, monospace" font-size="9.5" fill="#64748B">[4]</text>
+<circle cx="1108" cy="778" r="4.2" fill="#FFFFFF" stroke="#1E293B" stroke-width="2"/>
+<line x1="1098" y1="778" x2="1103" y2="778" stroke="#1E293B" stroke-width="2.2"/>
+<text x="1118" y="782" text-anchor="start" font-family="Menlo, monospace" font-size="10.6" font-weight="600" fill="#0F172A">GND (hàng Đen G)</text>
+<text x="1388" y="782" text-anchor="end" font-family="Menlo, monospace" font-size="9.5" fill="#64748B">[5]</text>
+<rect x="1106" y="791" width="284" height="19" rx="3" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="0.9"/>
+<text x="1113" y="804" font-family="Helvetica, Arial, sans-serif" font-size="9.2" font-weight="600" fill="#334155">24V đi rời thẳng vào VIN/GND đế A4988</text>
+<polyline points="978,310 978,808" fill="none" stroke="#1E293B" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="978,310 1098,310" fill="none" stroke="#1E293B" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="978" cy="310" r="4.1" fill="#1E293B" stroke="#FFFFFF" stroke-width="1"/>
+<polyline points="978,468 1098,468" fill="none" stroke="#1E293B" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="978" cy="468" r="4.1" fill="#1E293B" stroke="#FFFFFF" stroke-width="1"/>
+<polyline points="978,574 1098,574" fill="none" stroke="#1E293B" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="978" cy="574" r="4.1" fill="#1E293B" stroke="#FFFFFF" stroke-width="1"/>
+<polyline points="850,596 978,596" fill="none" stroke="#1E293B" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="978" cy="596" r="4.1" fill="#1E293B" stroke="#FFFFFF" stroke-width="1"/>
+<polyline points="978,778 1098,778" fill="none" stroke="#1E293B" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="978" cy="778" r="4.1" fill="#1E293B" stroke="#FFFFFF" stroke-width="1"/>
+<polyline points="506,808 978,808" fill="none" stroke="#1E293B" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="506" cy="808" r="4.1" fill="#1E293B" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="978" cy="808" r="4.1" fill="#1E293B" stroke="#FFFFFF" stroke-width="1"/>
+<rect x="632.0" y="801" width="176.0" height="13" rx="3" fill="#F1F5F9" fill-opacity="0.95" stroke="#1E293B" stroke-width="0.7"/>
+<text x="720" y="810.5" text-anchor="middle" font-family="Menlo, monospace" font-size="8.1" font-weight="700" fill="#1E293B">TRỤC GND CHUNG (HÀN THIẾC DÀY)</text>
+<polyline points="482,838 1002,838 1002,754 1098,754" fill="none" stroke="#DC2626" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="637.6" y="831" width="164.79999999999998" height="13" rx="3" fill="#FEF2F2" fill-opacity="0.95" stroke="#DC2626" stroke-width="0.7"/>
+<text x="720" y="840.5" text-anchor="middle" font-family="Menlo, monospace" font-size="8.1" font-weight="700" fill="#DC2626">+5V_SYS → CẤP LOGIC ĐẾ A4988</text>
+<polyline points="850,290 952,290 952,284 1098,284" fill="none" stroke="#BE123C" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="850,358 940,358 940,396 1098,396" fill="none" stroke="#4F46E5" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="850,392 928,392 928,420 1098,420" fill="none" stroke="#4F46E5" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="850,426 916,426 916,444 1098,444" fill="none" stroke="#4F46E5" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="850,460 904,460 904,550 1098,550" fill="none" stroke="#9333EA" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="850,494 892,494 892,682 1098,682" fill="none" stroke="#16A34A" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="850,528 880,528 880,706 1098,706" fill="none" stroke="#16A34A" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="850,562 868,562 868,730 1098,730" fill="none" stroke="#16A34A" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="20" y="904" width="1400" height="118" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="38" y="928" font-family="Helvetica, Arial, sans-serif" font-size="11.8" font-weight="700" fill="#0F172A">MÀU DÂY</text>
+<line x1="38" y1="946" x2="58" y2="946" stroke="#DC2626" stroke-width="3.2" stroke-linecap="round"/>
+<text x="65" y="950" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#334155">+5V_SYS (XL4015 → JP_5V → Nano, OLED, A4988)</text>
+<line x1="38" y1="965" x2="58" y2="965" stroke="#EA580C" stroke-width="3.2" stroke-linecap="round"/>
+<text x="65" y="969" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#334155">+3.3V RIÊNG (chỉ AS5600 VCC)</text>
+<line x1="38" y1="984" x2="58" y2="984" stroke="#1E293B" stroke-width="3.2" stroke-linecap="round"/>
+<text x="65" y="988" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#334155">GND chung (nối về cực âm nguồn 24V)</text>
+<line x1="38" y1="1003" x2="58" y2="1003" stroke="#2563EB" stroke-width="3.2" stroke-linecap="round"/>
+<text x="65" y="1007" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#334155">I2C_SDA (A4 — chung OLED &amp; AS5600)</text>
+<line x1="356" y1="946" x2="376" y2="946" stroke="#0D9488" stroke-width="3.2" stroke-linecap="round"/>
+<text x="383" y="950" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#334155">I2C_SCL (A5 — chung OLED &amp; AS5600)</text>
+<line x1="356" y1="965" x2="376" y2="965" stroke="#16A34A" stroke-width="3.2" stroke-linecap="round"/>
+<text x="383" y="969" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#334155">Motor A4988 (D2 STEP, D3 DIR, D4 EN)</text>
+<line x1="356" y1="984" x2="376" y2="984" stroke="#9333EA" stroke-width="3.2" stroke-linecap="round"/>
+<text x="383" y="988" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#334155">Van SMC 24V (D5 → MOSFET)</text>
+<line x1="356" y1="1003" x2="376" y2="1003" stroke="#4F46E5" stroke-width="3.2" stroke-linecap="round"/>
+<text x="383" y="1007" font-family="Helvetica, Arial, sans-serif" font-size="10.0" fill="#334155">EC11 (D6,D7,D8) | Đỏ đậm: E-STOP (D10)</text>
+<line x1="668" y1="918" x2="668" y2="1010" stroke="#E2E8F0" stroke-width="1.5"/>
+<text x="688" y="928" font-family="Helvetica, Arial, sans-serif" font-size="11.8" font-weight="700" fill="#0F172A">SỐ LƯỢNG HEADER HÀN LÊN BO LỖ 4×6 cm (BỎ GỌN CÁC CHÂN XÁM)</text>
+<text x="688" y="951" font-family="Helvetica, Arial, sans-serif" font-size="10.2" fill="#334155">• Hàng rào cái 1×15: 2 thanh (cắm Nano V3 đúng chiều USB-C quay lên như hình).</text>
+<text x="688" y="970" font-family="Helvetica, Arial, sans-serif" font-size="10.2" fill="#334155">• Bên TRÁI Nano: J5 AS5600 (5p) • J10 chờ 2 LED (3p) • J4 OLED (4p) • J1 XL4015 (2p) + JP_5V (2p) + tụ 1000µF/25V.</text>
+<text x="688" y="989" font-family="Helvetica, Arial, sans-serif" font-size="10.2" fill="#334155">• Bên PHẢI Nano: J8 E-STOP (2p) • J6 EC11 (4p) • J3 MOSFET van (2p) • J2 A4988 (5p).</text>
+<text x="688" y="1008" font-family="Helvetica, Arial, sans-serif" font-size="10.2" fill="#334155">• Tuyệt đối KHÔNG đưa 24V lên bo 4×6 cm; tụ 1000µF/25V đặt TRƯỚC JP_5V (phía XL4015).</text>
+</svg>

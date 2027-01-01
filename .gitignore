@@ -102,3 +102,8 @@ render_cache/
 *.cache
 *.gcode
 *.bgcode
+
+# ==============================================================================
+# 8. Local Private Notes & Campaign Drafts (Never Push to GitHub)
+# ==============================================================================
+local_notes/
